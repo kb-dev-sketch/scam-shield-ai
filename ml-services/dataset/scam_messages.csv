@@ -1,0 +1,11 @@
+message,label
+"Share your OTP immediately to prevent account blocking",scam
+"Your bank account has been suspended, verify now",scam
+"Congratulations you won a lottery, pay processing fee",scam
+"Click this link to claim your free reward",scam
+"Send money immediately to unlock your account",scam
+"Your appointment is confirmed for tomorrow",legitimate
+"Your electricity bill payment was successful",legitimate
+"Your salary has been credited to your account",legitimate
+"Your order has been shipped and will arrive tomorrow",legitimate
+"Thank you for contacting customer support",legitimate

@@ -1,0 +1,20 @@
+# Node
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# ML datasets
+ml-services/dataset/large_dataset/*.csv
+
+# Trained model files
+ml-services/models/*.pkl
+ml-services/models/*.joblib
+
+# System
+.DS_Store
